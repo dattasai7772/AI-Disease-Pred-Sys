@@ -247,13 +247,5 @@ This project is licensed under the MIT License.
 
 ---
 
-# 👨‍💻 Author
-
-**Jaswanth Nelluri**
-
-GitHub:
-https://github.com/jaswanthnelluri
-
----
 
 ⭐ If you like this project, don't forget to Star the repository!
